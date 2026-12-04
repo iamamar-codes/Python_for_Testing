@@ -3,7 +3,6 @@ def even(num):
         return True
     else:
         return False
-
 l=[]
 i=0
 while i<=4:
