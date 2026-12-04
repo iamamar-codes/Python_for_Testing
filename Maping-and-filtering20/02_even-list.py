@@ -10,10 +10,13 @@ while i<=4:
     l.insert(i,num)
     i=i+1
 print(l)
-i=0
-while i<=4:
-    data =l[i]
-    choice=even(data)
-    if choice==True:
-        print(l[i])
-    i=i+1
+# i=0
+# while i<=4:
+#     data =l[i]
+#     choice=even(data)
+#     if choice==True:
+#         print(l[i])
+#     i=i+1
+
+res=list(filter(even,l))
+print(res)
