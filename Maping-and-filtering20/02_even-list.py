@@ -3,20 +3,19 @@ def even(num):
         return True
     else:
         return False
+
 l=[]
 i=0
 while i<=4:
-    num=int(input("Enter a number: "))
-    l.insert(i,num)
+    num=int(input("Enter item : "))
+    l.append(num)
     i=i+1
 print(l)
-# i=0
-# while i<=4:
-#     data =l[i]
-#     choice=even(data)
-#     if choice==True:
-#         print(l[i])
-#     i=i+1
 
-res=list(filter(even,l))
-print(res)
+i=0
+while i<=4:
+    data=l[i]
+    choice=even(data)
+    if choice==True:
+        print(l[i])
+    i=i+1
