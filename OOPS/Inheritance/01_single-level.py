@@ -9,3 +9,14 @@ class B(A):
 ob=B()
 ob.dis_A()
 ob.dis_B()
+
+
+
+class parent:
+    def __init__(self):
+        self.a=10
+class child(parent):
+    pass
+
+ob=child()
+print(ob.a)
