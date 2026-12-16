@@ -1,6 +1,6 @@
 Student={"name":"Amar",
          "Age": 24,
-         "Addr": "Sagar"}
+         "Addr": "Bhopal"}
 
 print(Student)
 print(type(Student))
