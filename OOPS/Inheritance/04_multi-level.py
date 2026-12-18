@@ -13,3 +13,20 @@ c.gold()
 c.house()
 c.land()
 
+
+class Shape:
+    def draw(self):
+        print("Drawing a shape")
+
+class Rectangle(Shape):
+    def sides(self):
+        print("Rectangle has 4 sides")
+
+class Square(Rectangle):
+    def equal(self):
+        print("Square has all equal sides")
+
+s = Square()
+s.draw()
+s.sides()
+s.equal()
