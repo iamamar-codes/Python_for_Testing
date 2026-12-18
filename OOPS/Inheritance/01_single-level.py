@@ -16,7 +16,21 @@ class parent:
     def __init__(self):
         self.a=10
 class child(parent):
-    pass
+        pass
 
 ob=child()
 print(ob.a)
+# print(ob.b)
+
+
+class Avenger:
+    def fight(self):
+        print("Avenger fights the enemy")
+
+class IronMan(Avenger):
+    def repulsor(self):
+        print("Iron Man fires repulsor beam")
+
+i = IronMan()
+i.fight()
+i.repulsor()
