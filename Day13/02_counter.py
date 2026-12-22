@@ -15,6 +15,9 @@ print(Student.count)
 s3= Student("C")
 print(Student.count)
 
+s3= Student("d")
+print(Student.count)
+
 print(Student.count)
 print(s1.count) #here we can also use class name
 print(s2.sname)

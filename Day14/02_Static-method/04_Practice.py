@@ -23,3 +23,5 @@ s4 = Student("Ayush")
 print(Student.count, s4.sname)
 
 print("Total students:",Student.show_total())
+
+

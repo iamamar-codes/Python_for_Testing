@@ -7,6 +7,6 @@ class Person:
         self.__name=val
     getset=property(getter,setter)
 p1=Person()
-p1.getset="peter"
+p1.getset="kushwaha"
 res=p1.getset
 print(res)

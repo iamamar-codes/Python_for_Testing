@@ -15,3 +15,7 @@ print(type(s4))
 s5={10,20,30,40}
 print(s5[2]) #slicing and indexing not possible in sets
 print(s5[:3])
+
+
+
+

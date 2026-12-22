@@ -13,7 +13,6 @@ class Car:
 
 c1=Car()
 print(c1.brand)
-
 c1.start()
 c1.move()
 c1.stop()
@@ -21,9 +20,6 @@ c1.stop()
 Car.move()
 Car.stop()
 
-Car.Start() #Error
-
-
-
+Car.start() #Error
 
 

@@ -2,7 +2,7 @@ attempts = 0
 def login(password):
     global attempts
     if attempts >= 3:
-        print("Account locked")      #if we dont write this line, user can login after locked
+        print("Account locked")      #if we dont write this line, user can login even  after locked
     elif password == "Python123":
         print("Login successful")
     else:
