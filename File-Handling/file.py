@@ -10,6 +10,9 @@
 #     ptr.write(name+"\n")
 # ptr.close()
 
+
+# ---------------------------------------READ METHODS--------------------------------------------
+
 # ptr=open("text-file.txt","r")
 # res=ptr.read()
 # print(res)
