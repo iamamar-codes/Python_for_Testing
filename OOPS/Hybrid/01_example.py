@@ -2,7 +2,7 @@ class upper:
     @staticmethod
     def up():
         cap=''
-        for i in range (ord('A'),ord('B')):
+        for i in range (ord('A'),ord('Z')+1):
             cap=cap+chr(i)
         print(cap)
 
@@ -10,7 +10,7 @@ class Alphabet(upper):
     @staticmethod
     def low():
         small=''
-        for i in range (ord('a'),ord('z')):
+        for i in range (ord('a'),ord('z')+1):
             small=small+chr(i)
         print(small)
 class Digit:
