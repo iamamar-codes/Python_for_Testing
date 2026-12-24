@@ -6,5 +6,8 @@ class Person:
     def display(self):
         print(f"Person name is {self.__name} and age is {self.__age}")
 
-p1= Person("Amar", 24)
+name = input("Enter your name: ")
+age = int(input("Enter your age: "))
+
+p1= Person(name,age)
 p1.display()
