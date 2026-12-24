@@ -10,5 +10,8 @@ class Student(Person):
     def display(self):
         print(f"Student name is {self._name} and age is {self._age}")
 
-s1=Student("Amar kushwaha",24)
+name = input("Enter your name: ")
+age = int(input("Enter your age: "))
+
+s1=Student(name,age)
 s1.display()
