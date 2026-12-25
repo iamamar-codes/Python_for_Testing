@@ -1,8 +1,8 @@
 class Employee:
-    def __init__(self):
-        self.__id=0
-        self.__name=""
-        self.__sal=0
+    # def __init__(self):
+    #     self.__id=0
+    #     self.__name=""
+    #     self.__sal=0
     def setter(self,id,name,sal):
         self.__id=id
         self.__name=name
