@@ -1,14 +1,15 @@
 class Student:
-    def __init__(self,name,marks):
+    def __init__(self,name):
         self.name=name
-        self.marks=marks
     def get_avg(self):
-        sum=0
-        for i in self.marks:
-            sum=sum+i
-        print(f"Student {self.name}'s Average is:",sum/3)
-
-s1=Student("Amar",[90,97,95])
-s1.get_avg()
-s1.name="Amar Kushwaha"
+        l=[]
+        i=1
+        while i<=3:
+            marks= int(input(f"Sub{i} Marks:"))
+            l.append(marks)
+            i=i+1
+        res=sum(l)/len(l)
+        print(f"Student {self.name}'s Average is: {res:.2f}") #Number of Digits after Decimal
+name=input("Enter a name:")
+s1=Student(name)
 s1.get_avg()
